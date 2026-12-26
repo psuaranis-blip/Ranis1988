@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+  namespace 'ru.kolobok.game'
+  compileSdk 34
+  defaultConfig { applicationId 'ru.kolobok.game'; minSdk 24; targetSdk 34; versionCode 1; versionName '1.0' }
+}
